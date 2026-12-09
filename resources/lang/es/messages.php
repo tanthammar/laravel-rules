@@ -5,6 +5,7 @@ return [
     'alpha_num_space' => 'El campo :attribute solo puede contener letras, números y espacios.',
     'alpha_dash_space' => 'El campo :attribute solo puede contener letras, números, los caracteres: / , . - _ y espacios.',
     'alpha_dash_space_and' => 'El campo :attribute solo puede contener letras, números, los caracteres: & / , . - _ y espacios.',
+    'alpha_dash_space_and_apostrophe' => 'El campo :attribute solo puede contener letras, números, los caracteres: & / , . \' - _ y espacios.',
     'alpha_dash_space_at' => 'El campo :attribute solo puede contener letras, números, los caracteres: @ . , _ - sin espacios.',
     'bankgiro' => 'El número debe ser un BankGiro sueco válido',
     'bankkonto' => 'El número debe ser una cuenta bancaria sueca válida',
